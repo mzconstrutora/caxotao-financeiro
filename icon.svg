@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="96" fill="#0E1013"/><circle cx="256" cy="212" r="122" fill="none" stroke="#C6A15B" stroke-width="38"/><circle cx="256" cy="212" r="42" fill="#C6A15B"/><text x="256" y="420" text-anchor="middle" font-family="Jost,Arial" font-weight="600" font-size="60" letter-spacing="12" fill="#F4F1EA">APEXS</text><text x="256" y="466" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="22" letter-spacing="6" fill="#C6A15B">CAXOTÃO PNEUS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="110 110 860 860">
+<rect x="130" y="238" width="820" height="604" rx="86" fill="#FFC20E"/>
+<rect x="168" y="276" width="744" height="528" rx="50" fill="none" stroke="#111113" stroke-width="16"/>
+<circle cx="238" cy="340" r="20" fill="#111113"/><circle cx="842" cy="340" r="20" fill="#111113"/>
+<circle cx="540" cy="497" r="194" fill="#111113"/>
+<circle cx="540" cy="497" r="168" fill="none" stroke="#8C6E12" stroke-width="7"/>
+<circle cx="540" cy="497" r="118" fill="none" stroke="#8C6E12" stroke-width="7"/>
+<circle cx="540" cy="497" r="92" fill="#FFC20E"/>
+<circle cx="540" cy="497" r="81" fill="#111113"/>
+<circle cx="540" cy="497" r="74" fill="#FFC20E"/>
+<g transform="translate(540 497)" fill="#111113"><rect x="-7" y="-80" width="14" height="62" transform="rotate(0)"/><rect x="-7" y="-80" width="14" height="62" transform="rotate(72)"/><rect x="-7" y="-80" width="14" height="62" transform="rotate(144)"/><rect x="-7" y="-80" width="14" height="62" transform="rotate(216)"/><rect x="-7" y="-80" width="14" height="62" transform="rotate(288)"/><circle r="24"/></g>
+<circle cx="540" cy="497" r="9" fill="#FFC20E"/>
+<g fill="#111113"><rect x="270" y="713" width="27" height="27"/><rect x="297" y="740" width="27" height="27"/><rect x="324" y="713" width="27" height="27"/><rect x="351" y="740" width="27" height="27"/><rect x="378" y="713" width="27" height="27"/><rect x="405" y="740" width="27" height="27"/><rect x="432" y="713" width="27" height="27"/><rect x="459" y="740" width="27" height="27"/><rect x="486" y="713" width="27" height="27"/><rect x="513" y="740" width="27" height="27"/><rect x="540" y="713" width="27" height="27"/><rect x="567" y="740" width="27" height="27"/><rect x="594" y="713" width="27" height="27"/><rect x="621" y="740" width="27" height="27"/><rect x="648" y="713" width="27" height="27"/><rect x="675" y="740" width="27" height="27"/><rect x="702" y="713" width="27" height="27"/><rect x="729" y="740" width="27" height="27"/><rect x="756" y="713" width="27" height="27"/><rect x="783" y="740" width="27" height="27"/></g>
+</svg>
