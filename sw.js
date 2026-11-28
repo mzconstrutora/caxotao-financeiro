@@ -1,5 +1,5 @@
 // Service worker simples: guarda a casca do app para abrir rápido; dados sempre vêm do Supabase.
-const CACHE = 'caxotao-v4';
+const CACHE = 'caxotao-v5';
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => { e.waitUntil(self.clients.claim()); });
 self.addEventListener('fetch', (e) => {
