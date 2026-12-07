@@ -1695,7 +1695,7 @@ body.sb-min .sidebar .brand > div::before{display:none!important}  /* esconde o 
     <header class="topbar">
       <div style="display:flex;align-items:center;gap:11px">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="12 -8 110 120" style="width:24px;height:27px"><g><path d="M25.2,94 L68,14 L109.7,94" fill="none" stroke="#F4F1EA" stroke-width="11"/><path d="M98,70 L60,70 L47.3,94" fill="none" stroke="#F4F1EA" stroke-width="10"/></g><circle cx="60" cy="101" r="4.3" fill="#E4C684"/><circle cx="75.5" cy="101" r="4.3" fill="#E4C684"/></svg>
-        <span class="brand-name" style="font-size:13px">APEXS <span>FINANCEIRO</span></span>
+        <span class="brand-name" style="font-size:13px">FINANCEIRO <span>· CAXOTÃO PNEUS</span></span>
       </div>
       <button class="btn btn-gold btn-sm" onclick="go('pagar');openContaPagar('novo')">+ Nota</button>
     </header>
@@ -11159,6 +11159,7 @@ async function baixarDaNuvem(inicial){
   sbCarregadoEm=data.updated_at; nuvemPronta=true;
   aplicarSnapshot(data.payload);
   nuvemAssinatura=assinaturaDados(data.payload);
+  if(inicial && location.hash!=='#painel'){ try{ go('pagar'); }catch(e){} }   /* Caxotão: abre direto em Contas a pagar */
   salvarDados(); initFilters(); refreshAll();
   statusNuvem(`nuvem · ${sbRole==='admin'?'edição':'somente leitura'}`,'ok-txt');
   if(inicial)toast('✓ Dados carregados da nuvem'+(data.updated_mail?' · último salvo por '+data.updated_mail:''));
